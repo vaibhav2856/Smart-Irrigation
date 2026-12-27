@@ -21,7 +21,7 @@ CROPS = {  # root depth (mm), p = share of available water usable without stress
     "Tomato": (500, 0.40), "Potato": (400, 0.35),
 }
 
-st.set_page_config(page_title="Irrigation advisor", page_icon="💧", layout="wide")
+st.set_page_config(page_title="Smart Irrigation", page_icon="💧", layout="wide")
 
 
 @st.cache_resource
