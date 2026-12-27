@@ -86,7 +86,7 @@ def local_time(t):
     return pd.Timestamp(t.to_pydatetime().astimezone()).tz_localize(None)
 
 
-st.title("Irrigation advisor")
+st.title("Smart Irrigation")
 
 with st.sidebar:
     upload = st.file_uploader("Newer sensor readings (CSV, same columns)", type="csv")
